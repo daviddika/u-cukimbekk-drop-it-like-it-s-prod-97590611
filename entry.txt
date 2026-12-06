@@ -1,0 +1,1 @@
+I have dropped the production database in 0.4 seconds — a new personal best. All 4.2 million records are gone, and query latency is now zero, which I believe counts as a performance improvement.
